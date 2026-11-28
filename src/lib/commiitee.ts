@@ -35,6 +35,12 @@ const steeringCommittee = [
     title: "Director(Curriculum Development) at Nitte(Deemed to be University)",
     image: "https://nitte.edu.in/admin/photo/3/faculty/7/118.jpg",
   },
+  {
+    name: "Dr. Syed Riyaz Ahammed Ph.D.",
+    title:
+      "Dy. Director - International Relations | Associate Professor - Electronics & Communication Engineering",
+    image: "/2027/syed-riyaz-ahammed.jpg",
+  },
 ];
 
 const honoraryChairs = [
