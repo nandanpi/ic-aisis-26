@@ -31,7 +31,7 @@ export default function RegistrationFees() {
       description:
         "For international authors, researchers, students, and delegates",
       fees: {
-        amount: "$80",
+        amount: "$100",
       },
     },
   ];
@@ -92,7 +92,7 @@ export default function RegistrationFees() {
             <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/20 inline-block">
               <p className="text-blue-100 text-sm">
                 <AlertCircle className="w-4 h-4 inline mr-2" />
-                Flat registration fee: ₹8,000 (Indian Participants) | $80 (International Participants)
+                Flat registration fee: ₹8,000 (Indian Participants) | $100 (International Participants)
               </p>
             </div>
           </div>
@@ -334,7 +334,7 @@ export default function RegistrationFees() {
                       • Participants from Karnataka must present in-person at NMAM Institute of Technology, Nitte
                     </li>
                     <li>
-                      • Registration fee: <strong>₹8,000</strong> for Indian authors/participants and <strong>$80</strong> for International authors/participants
+                      • Registration fee: <strong>₹8,000</strong> for Indian authors/participants and <strong>$100</strong> for International authors/participants
                     </li>
                     <li>
                       • Registration fees are non-refundable after payment
