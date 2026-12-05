@@ -36,9 +36,9 @@ const steeringCommittee = [
     image: "https://nitte.edu.in/admin/photo/3/faculty/7/118.jpg",
   },
   {
-    name: "Er. Prof. Harikrishna Bhat",
+    name: "Prof. Harikrishna Bhat",
     title:
-      "Director (International Relations / International Collaborations) at Nitte (Deemed to be University)",
+      "Director - International Collaborations at Nitte (Deemed to be University)",
     image: "/2027/harikrishna-bhat.png",
   },
   {
