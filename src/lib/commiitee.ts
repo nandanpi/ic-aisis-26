@@ -36,6 +36,12 @@ const steeringCommittee = [
     image: "https://nitte.edu.in/admin/photo/3/faculty/7/118.jpg",
   },
   {
+    name: "Er. Prof. Harikrishna Bhat",
+    title:
+      "Director (International Relations / International Collaborations) at Nitte (Deemed to be University)",
+    image: "/2027/harikrishna-bhat.png",
+  },
+  {
     name: "Dr. Syed Riyaz Ahammed Ph.D.",
     title:
       "Dy. Director - International Relations | Associate Professor - Electronics & Communication Engineering",
