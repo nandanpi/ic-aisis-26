@@ -11,7 +11,7 @@ export default function Contact() {
       title: "General Chair",
       department: "Associate Professor, Dept. of CSE",
       institution: "NMAM Institute of Technology, Nitte",
-      email: "shashankshetty@nitte.edu.in",
+      email: "ic-aisis@nmamit.in",
       image:
         "https://res.cloudinary.com/dqtyllykk/image/upload/v1748665153/shashankShetty_Large_rurgwa.jpg",
     },
@@ -20,7 +20,7 @@ export default function Contact() {
       title: "General Chair",
       department: "Associate Professor, Dept. of MCA",
       institution: "NMAM Institute of Technology, Nitte",
-      email: "mangalapshetty@nitte.edu.in",
+      email: "ic-aisis@nmamit.in",
       image:
         "https://res.cloudinary.com/dqtyllykk/image/upload/v1748665133/mangalaShetty_Large_rd68u3.jpg",
     },
@@ -29,7 +29,7 @@ export default function Contact() {
       title: "General Chair",
       department: "Associate Professor, Dept. of EEE",
       institution: "NMAM Institute of Technology, Nitte",
-      email: "ramakrishna.n@nitte.edu.in",
+      email: "ic-aisis@nmamit.in",
       image:
         "https://nitte.edu.in/admin/photo/3/faculty/6/2811.jpg",
     },
@@ -41,7 +41,7 @@ export default function Contact() {
       title: "Student Chair",
       department: "Department of Computer Science",
       institution: "NMAM Institute of Technology, Nitte",
-      email: "nnm23cs124@nmamit.in",
+      email: "ic-aisis@nmamit.in",
       image:
         "https://res.cloudinary.com/dstpdenfa/image/upload/v1764619910/profile_pictures/profile_158_1764619910.jpg",
     },
